@@ -13,23 +13,15 @@ design and RL generalization. I also have a new projects in the planning stages
 that will utilize AI integration and steam API to help indecisive friend groups (like mine).
 
 ### 🛠️ Tech Stack
-**Languages**
-
 ![Python](https://img.shields.io/badge/Python-b8a149?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**Libraries & frameworks**
-
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Gymnasium](https://img.shields.io/badge/Gymnasium-00897B?style=for-the-badge&logo=python&logoColor=white)
 ![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-4051B5?style=for-the-badge&logo=python&logoColor=white)
-
-**Tools & platforms**
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
