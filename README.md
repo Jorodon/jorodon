@@ -9,8 +9,10 @@ design and RL generalization, and building Python evaluation tools.
 
 **Languages:** Python, C++, Java, C#.
 
-**Tools I use:** Python, Flask, pytest, Git, Gymnasium, Stable-Baselines3,
-and Unity.
+**Libraries & frameworks:** NumPy, Flask, pytest, Gymnasium,
+Stable-Baselines3.
+
+**Tools & platforms:** Git, SQLite, Unity.
 
 **Selected work:** [Gradient Gators](https://github.com/Jorodon/gradient-gators)
 · [Gator Check-In](https://github.com/Jorodon/wellness-check-in)
