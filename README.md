@@ -37,7 +37,7 @@ contributions, lessoned learned, and technical details. I'm also planning
 a development blog to share experiments, project updates, and reflections!
 
 ### 🤝 Let's Connect!
-I'm always striving to learn more and improve, so feel free to reach out!
+I'm always striving to talk about my projects, learn more, and improve, so feel free to reach out!
 
 [LinkedIn](https://www.linkedin.com/in/jordon-taylor-17932b1bb/)
 · [Email](mailto:jordontaylorjpt@gmail.com)
