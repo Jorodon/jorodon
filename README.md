@@ -1,16 +1,21 @@
-## Hi there 👋
+# Jordon Taylor
 
-<!--
-**Jorodon/jorodon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a University of Florida computer science senior graduating in December
+2026 and seeking junior software engineering opportunities.
 
-Here are some ideas to get you started:
+I'm interested in AI integration, reinforcement learning, and AI safety.
+Currently, I'm finishing Gradient Gators, a team research project on reward
+design and RL generalization, and building Python evaluation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Python, C++, Java, C#.
+
+**Tools I use:** Python, Flask, pytest, Git, Gymnasium, Stable-Baselines3,
+and Unity.
+
+**Selected work:** [Gradient Gators](https://github.com/Jorodon/gradient-gators)
+· [Gator Check-In](https://github.com/Jorodon/wellness-check-in)
+· [Steam Game Similarity](https://github.com/Jorodon/steam-game-similarity)
+
+[Portfolio](https://jordontaylor.dev/)
+· [LinkedIn](https://www.linkedin.com/in/jordon-taylor-17932b1bb/)
+· [Email](mailto:jordontaylorjpt@gmail.com)
