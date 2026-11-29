@@ -33,6 +33,7 @@ that will utilize AI integration and steam API to help indecisive friend groups 
 [Gradient Gators](https://github.com/Jorodon/gradient-gators)
 · [Gator Check-In](https://github.com/Jorodon/wellness-check-in)
 · [Steam Game Similarity](https://github.com/Jorodon/steam-game-similarity)
+· [Litter to Life](https://github.com/Jorodon/litter-to-life)
 
 Visit my [portfolio](https://jordontaylor.dev/) for more about my project
 contributions, lessoned learned, and technical details. I'm also planning
